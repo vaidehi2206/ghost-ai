@@ -1,10 +1,25 @@
-import { Button } from "@/components/ui/button";
+"use client";
+
+import { useState } from "react";
+import { EditorNavbar } from "@/components/editor/editor-navbar";
+import { ProjectSidebar } from "@/components/editor/project-sidebar";
 
 export default function Home() {
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+
   return (
-    <div className="flex h-screen items-center justify-center">
-      <p>ghost ai</p>
-      <Button>Click Me</Button>
+    <div className="h-screen bg-base">
+      <EditorNavbar
+        isOpen={sidebarOpen}
+        onToggle={() => setSidebarOpen((v) => !v)}
+      />
+      <ProjectSidebar
+        isOpen={sidebarOpen}
+        onClose={() => setSidebarOpen(false)}
+      />
+      <main className="pt-12 flex items-center justify-center h-full text-copy-muted text-sm">
+        canvas goes here
+      </main>
     </div>
   );
 }

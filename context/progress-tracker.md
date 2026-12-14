@@ -8,15 +8,16 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Goal
 
-- Define the immediate implementation goal here.
+- Editor chrome: navbar + sidebar shell complete; ready for canvas and further features.
 
 ## Completed
 
 - **01-design-system**: shadcn/ui initialized (Tailwind v4), Button + Card + Dialog + Input + Tabs + Textarea + ScrollArea installed, lucide-react installed, lib/utils.ts with cn() helper, dark class applied to html element.
+- **02-editor**: Ghost AI design tokens added to globals.css (@theme inline + :root). Created `components/editor/editor-navbar.tsx` (fixed top navbar, sidebar toggle with PanelLeftOpen/PanelLeftClose) and `components/editor/project-sidebar.tsx` (floating overlay sidebar, Tabs for My Projects/Shared, New Project button). Wired together in app/page.tsx.
 
 ## In Progress
 
-- None yet.
+- None.
 
 ## Next Up
 
